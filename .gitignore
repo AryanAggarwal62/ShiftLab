@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-cache-local/
+.pytest-tmp/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Generated ShiftLab outputs
+artifacts/data/*
+artifacts/models/*
+artifacts/reports/*
+!artifacts/data/.gitkeep
+!artifacts/models/.gitkeep
+!artifacts/reports/.gitkeep
+
+# Local environment
+.env
+.streamlit/secrets.toml
